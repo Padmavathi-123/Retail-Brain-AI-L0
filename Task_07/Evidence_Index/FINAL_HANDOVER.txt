@@ -1,0 +1,6 @@
+L0 EVIDENCE PACKAGE
+Use README_START_HERE.txt to reproduce all seven tasks.
+The video guide is a recording plan; the student must record and submit the actual video.
+Unresolved records remain visible and require owner or source evidence.
+S001 weekly sales are known subtotals, not complete totals where reports are missing.
+Check Evidence_Index.csv for missing files before submission.

@@ -1,0 +1,11 @@
+TASK 5 - TWO-WEEK COMPARISON FOR S001
+Week 1 known subtotal INR: 32110
+Week 2 known subtotal INR: 28590
+Change INR: -3520
+These are known subtotals, not complete weekly totals.
+S001 Week 2 weekly report is missing.
+S001 daily report for December 11 is missing.
+Week 1 daily reports are all marked received.
+Independent verification uses original raw reports and upload manifest.
+See Independent_Check_From_Originals.csv for PASS/FAIL results.
+Preliminary and final figures have different scopes and are not directly comparable.

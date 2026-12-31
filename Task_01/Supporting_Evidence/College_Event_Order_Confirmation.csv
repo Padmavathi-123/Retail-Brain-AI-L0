@@ -1,0 +1,2 @@
+Order_ID,Transaction_ID,Receipt_No,Store_ID,Order_Date,Product_ID,Product_Name,Quantity,Unit_Price_INR,Discount_INR,Expected_Net_Sales_INR,Order_Purpose,Evidence_Status,Evidence_Note
+COLLEGE_EVENT_ORDER_001,TX_BULK_001,RC_BULK_001,S001,2026-12-09,P001,Whole Wheat Bread,120,50,300,5700,College event bread order,Synthetic supporting order confirmation,Practice evidence created for this project; not a real business document

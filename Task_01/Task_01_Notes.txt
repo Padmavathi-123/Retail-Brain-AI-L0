@@ -1,0 +1,11 @@
+TASK 1 - SYNTHETIC PRACTICE DATA
+Four raw reports x 250 rows = 1,000 source rows.
+Two stores, two bread products and two purchase channels.
+Two genuine similar purchases have separate transaction IDs and receipts.
+Exactly one sale has an original upload and a re-upload copy.
+See Supporting_Evidence/Upload_Manifest.csv.
+A large college-event order is recorded as TX_BULK_001.
+See Supporting_Evidence/College_Event_Order_Confirmation.csv.
+Daily register includes one missing report and one zero-sales report.
+Weekly register includes a missing weekly report.
+All records and supporting evidence are synthetic practice data.

@@ -1,0 +1,2 @@
+Store_ID,Week_1_Known_Subtotal_INR,Week_2_Known_Subtotal_INR,Change_INR,Change_Direction,Percentage_Change_Between_Known_Subtotals,Conclusion_Limit
+S001,32110,28590,-3520,Decrease,-10.96,"These are known subtotals, not complete weekly totals. S001 Week 2 weekly report is missing and the daily report for December 11 is missing."

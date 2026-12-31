@@ -1,0 +1,11 @@
+Check,Count,Potential_Impact
+Rows inspected,1000,All combined rows
+Missing Product_ID,4,Product classification incomplete
+Missing Transaction_ID,4,Transaction traceability affected
+Invalid timestamps,4,Week assignment uncertain
+Negative quantity,4,Could be return or error
+Zero quantity,4,Needs receipt status
+Arithmetic mismatches,12,Correct amount not yet known
+Duplicate candidate rows,2,Rows sharing a transaction ID
+Confirmed duplicate upload rows,2,Manifest confirms original and re-upload
+Missing transaction IDs,4,Not counted as duplicate IDs

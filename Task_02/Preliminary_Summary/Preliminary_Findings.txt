@@ -1,0 +1,11 @@
+TASK 2 - PRELIMINARY, UNVERIFIED SUMMARY
+Source files combined: 4
+Combined rows: 1000
+Reported quantity: 3121
+Reported sales INR (unverified): 135390
+Missing cells: 12
+Unparseable timestamps: 4
+Duplicate candidate rows: 2
+Uncertainties: missing fields, invalid timestamp, non-positive quantity, arithmetic mismatch, duplicate candidate and missing reports.
+Duplicate candidates are flagged, not removed.
+Original raw reports are not modified. No cleaning was done.

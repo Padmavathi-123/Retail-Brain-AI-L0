@@ -1,0 +1,9 @@
+TASK 6 - QUESTIONS AND CHANGE TESTS
+Owner questions distinguish answerable questions from questions requiring additional evidence.
+Changed_Wording_Test.csv tests two different phrasings for the same store and week.
+Missing_Information_Test.csv records a separate copy with one valid source row removed.
+The changed copy is recalculated using the upload manifest and the same eligibility rules.
+Restore_Reproduce_Test.csv compares SHA-256 hashes and recalculated subtotals.
+The original combined file is never edited.
+The removed-row copy is only a test version.
+A missing report is not treated as zero sales.

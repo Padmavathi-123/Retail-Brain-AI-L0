@@ -1,0 +1,29 @@
+REVIEWER GUIDE - L0
+Open README_START_HERE.txt first. Run scripts from the project root in order.
+
+Suggested demonstration:
+1. Task 1: show business rules, the four raw reports, masters, daily/weekly
+   registers, the similar-purchase pair and the large order.
+2. Task 2: show combined 1,000-row dataset, source filename/row number, and
+   preliminary figures marked UNVERIFIED.
+3. Task 3: show record-specific issue register and evidence requirements.
+4. Task 4: show decision log, cleaned copy, unresolved rows and row accounting.
+5. Task 5: show S001 Week 1/Week 2 known subtotals, limitations and independent
+   calculation from original raw reports.
+6. Task 6: show changed wording, missing-information and restore/reproduce tests.
+7. Task 7: show evidence index and video plan.
+
+Suggested explanation:
+"I created a synthetic two-store bread-shop dataset with 1,000 transactions
+covering two consecutive weeks. I preserved the raw reports, combined them with
+source traceability, investigated identifiable data issues, made only
+evidence-supported changes in a separate copy, retained unresolved rows,
+compared two weekly known subtotals for one store, independently recalculated
+them from the original reports, and tested changed wording and missing data.
+The package includes scripts and saved evidence so the work can be reproduced."
+
+Video requirement:
+The platform brief says maximum 15 minutes and the checklist says five minutes.
+Aim for approximately five minutes, which is within the maximum. The student
+must record their own screen and voice; this package contains a script/shot
+plan, not a pre-recorded personal video.

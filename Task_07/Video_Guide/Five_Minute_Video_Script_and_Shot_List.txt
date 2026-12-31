@@ -1,0 +1,28 @@
+L0 VIDEO PLAN - TARGET ABOUT 5 MINUTES (MAXIMUM 15 MINUTES)
+
+0:00-0:35 INTRODUCTION
+Introduce Fresh Loaf Bakery, two stores, two products, two channels, the two-week period and synthetic data.
+
+0:35-1:15 TASK 1 AND TASK 2
+Show four source reports, report registers, similar purchases, large order, combined data and preliminary summary.
+
+1:15-2:05 TASK 3
+Show record-level issues, missing fields, invalid dates, arithmetic mismatches and duplicate evidence.
+
+2:05-2:55 TASK 4
+Show cleaning decisions and row accountability. Explain why genuine purchases were preserved and unresolved records were retained.
+
+2:55-3:55 TASK 5
+Show S001 weekly comparison and independent verification. Explain known subtotals and missing-report limitations.
+
+3:55-4:35 TASK 6
+Show changed wording, missing-information and restore/reproduce test results.
+
+4:35-5:00 TASK 7 AND LIMITATIONS
+Show the evidence index and explain remaining uncertainties.
+
+RECORDING CHECKLIST
+- Record your own screen and voice.
+- Keep the video within 15 minutes.
+- Show the outputs from this exact project version.
+- Save the actual video alongside the project if the portal permits.

@@ -1,0 +1,3 @@
+Week,Verified_Record_Count,Known_Quantity_Subtotal,Known_Sales_Subtotal_INR,Weekly_Report_Status,Missing_Daily_Report_Count,Interpretation
+Week 1,241,753,32110,Received,0,Available records; daily report coverage checked
+Week 2,178,657,28590,Missing,1,Incomplete - weekly report missing

@@ -1,0 +1,5 @@
+Store_ID,Week,Start_Date,End_Date,Report_Status,Expected_Check_Time
+S001,Week 1,2026-12-01,2026-12-07,Received,Monday 2:00 PM
+S001,Week 2,2026-12-08,2026-12-14,Missing,Monday 2:00 PM
+S002,Week 1,2026-12-01,2026-12-07,Received,Monday 2:00 PM
+S002,Week 2,2026-12-08,2026-12-14,Received,Monday 2:00 PM

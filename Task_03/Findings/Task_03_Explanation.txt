@@ -1,0 +1,11 @@
+TASK 3 - INSPECT A COPY AND EXPLAIN PROBLEMS
+Rows inspected: 1000
+Confirmed duplicate upload rows: 2
+The upload manifest identifies one original upload and one re-upload of the same transaction.
+Both duplicate rows are retained at Task 3. No cleaning or deletion was performed.
+Missing transaction IDs are uncertain records, not confirmed duplicate sales.
+Similar genuine purchases have separate transaction identifiers and receipt references.
+The college event order is retained as a genuine large order requiring supporting evidence.
+An arithmetic mismatch proves an inconsistency, not which input is incorrect.
+Invalid timestamps are confirmed invalid fields, but their intended dates are unknown.
+All findings are based on an inspection copy. Original raw reports remain unchanged.

@@ -1,0 +1,44 @@
+BUILD VALIDATION - REVISED AGAINST THE USER'S FULL L0 DESCRIPTION
+Raw files: 4
+Raw rows: 1000
+Combined rows: 1000
+Independent checks all PASS: True
+Restore/reproduce hash test: PASS
+All seven task scripts executed successfully in sequence.
+The actual video must be recorded by the student; a script/shot list is included.
+
+Task_01/task1_create_business_and_reports.py | exit code 0
+TASK 1 COMPLETE
+Four raw reports created; 250 rows each; total 1,000.
+Similar purchases: separate transaction IDs and receipt numbers.
+Large order: TX_BULK_001; quantity 120; discount INR 300.
+Daily register includes one missing report and one explicit zero-sales report.
+
+Task_02/task2_combine_and_preliminary_summary.py | exit code 0
+TASK 2 COMPLETE - combined records: 1000
+
+Task_03/task3_inspect_copy_and_explain.py | exit code 0
+TASK 3 COMPLETE - record-level issues: 44
+
+Task_04/task4_clean_with_evidence.py | exit code 0
+TASK 4 COMPLETE
+ Original_Rows  Rows_In_Cleaned_Copy  Rows_Retained_Checks_Passed  Rows_Set_Aside_For_Review  Duplicate_Candidate_Rows_Kept  Total_Accounted_For
+          1000                  1000                          968                         32                              8                 1000
+
+Task_05/task5_final_summary_and_independent_check.py | exit code 0
+TASK 5 COMPLETE
+Store_ID  Week_1_Known_Subtotal_INR  Week_2_Known_Subtotal_INR  Change_INR Change_Direction  Percentage_Change_vs_Week_1                                                                                                                                          Conclusion_Limit
+    S001                      35680                      27920       -7760         Decrease                       -21.75 Week 2 is incomplete because its weekly report is marked Missing; Week 1 also has a missing daily report. These are known subtotals, not complete totals.
+  Week  Cleaned_Summary_Total_INR  Independent_Original_Source_Total_INR Verification                                         Method
+Week 1                      35680                                  35680         PASS Recalculated from original Task_01 raw reports
+Week 2                      27920                                  27920         PASS Recalculated from original Task_01 raw reports
+
+Task_06/task6_questions_and_change_tests.py | exit code 0
+TASK 6 COMPLETE
+Wording test rows: 2
+Restore result: PASS
+
+Task_07/task7_build_evidence_package.py | exit code 0
+TASK 7 COMPLETE
+Evidence index and video guide saved.
+

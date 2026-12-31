@@ -1,0 +1,3 @@
+Transaction_ID,Receipt_No,Store_ID,Source_File,Source_Row_Number,Upload_Batch_ID,Upload_Status,Evidence_Note
+S1_COUNTER_0005,RC_S1_COUNTER_0005,S001,Store_1_Counter_Report.csv,5,S1_COUNTER_REUPLOAD_01,Re-upload,Synthetic upload manifest for duplicate-upload scenario
+S1_COUNTER_0005,RC_S1_COUNTER_0005,S001,Store_1_Counter_Report.csv,6,S1_COUNTER_BATCH_01,Original upload,Synthetic upload manifest for duplicate-upload scenario

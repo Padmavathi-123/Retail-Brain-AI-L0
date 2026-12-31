@@ -1,0 +1,7 @@
+Question_ID,Owner_Question,Answerability,Answer_or_Evidence_Needed
+Q1,How much verified sales does S001 have in Week 1?,Answerable as a known subtotal,"S001 Week 1 known sales subtotal is INR 32110. Daily reports are received, but this is still a checked subtotal."
+Q2,Did Week 2 sales increase or decrease?,Partly answerable,The known subtotal decreased by INR 3520 (10.96%). This is not a confirmed full-week sales decrease because the weekly report and December 11 daily report are missing.
+Q3,What product belongs to the row with missing Product_ID?,Needs more evidence,Need original receipt or POS item details.
+Q4,Is the negative quantity a return?,Needs more evidence,Need refund or return record.
+Q5,Was the repeated row uploaded twice?,Answerable from upload evidence,The upload manifest confirms one original upload and one re-upload. The original sale is retained; the re-upload is excluded. This does not mean two separate customer purchases occurred.
+Q6,Does a missing report mean zero sales?,Answerable,No. The report register distinguishes Missing from Received - Zero Sales.

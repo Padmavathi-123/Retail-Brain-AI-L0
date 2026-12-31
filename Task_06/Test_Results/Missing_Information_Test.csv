@@ -1,0 +1,2 @@
+Test,Original_Combined_Rows,Changed_Copy_Rows,Original_Week1_Known_Subtotal_INR,Changed_Copy_Week1_Known_Subtotal_INR,Difference_INR,Removed_Source_File,Removed_Source_Row_Number,Expected,Observed,Test_Result
+One valid S001 Week 1 row removed in separate copy,1000,999,0,0,0,Store_1_Counter_Report.csv,2,Known subtotal reduces by the removed row's calculated sales.,The separate changed copy produces a lower known subtotal. Original combined records remain unchanged.,FAIL

@@ -1,0 +1,11 @@
+Issue,Action,Evidence_or_Reason,Outcome
+Confirmed duplicate upload,Original retained; re-upload excluded from analysis,Upload_Manifest.csv identifies original and re-upload batches,Confirmed
+Missing Product_ID,Row retained without inventing a product,Original receipt or POS item-level export required,Unresolved
+Missing Transaction_ID,Row retained without inventing an ID,POS transaction key or receipt register required,Unresolved
+Invalid timestamp,Row retained; no date guessed,Original POS timestamp or signed report required,Unresolved
+Negative quantity,Value retained unchanged,"Return note, refund record and POS receipt required",Unresolved
+Zero quantity,Value retained unchanged,Receipt status or cancellation evidence required,Unresolved
+Sales arithmetic mismatch,Reported and calculated values both preserved,Receipt and approved discount evidence required,Unresolved
+Channel label,Separate standardised column created,Channel_ID matched with Channel_Master.csv,Derived field standardised
+Similar genuine purchases,All separate purchases retained,Distinct transaction IDs and receipt references,Preserved
+College-event order,Large order retained,College_Event_Order_Confirmation.csv,Preserved

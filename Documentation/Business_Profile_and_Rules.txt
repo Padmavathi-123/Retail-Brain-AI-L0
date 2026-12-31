@@ -1,0 +1,24 @@
+FRESH LOAF BAKERY - BUSINESS PROFILE AND REPORTING RULES
+Business scenario: Nisha manages a small bread shop with two stores.
+S001: Campus Corner Shop
+S002: Green Homes Bakery
+P001: Whole Wheat Bread, INR 50 per unit
+P002: White Bread, INR 40 per unit
+C001: Counter sales
+C002: Online sales
+Reporting period: 1-14 December 2026.
+
+Rules:
+1. Net sales = (Quantity x Unit Price) - Discount.
+2. Each store should submit one daily report covering both sales channels.
+3. A zero-sales report must explicitly state that there were no sales.
+4. A missing report means no report was received; it must not be treated as zero.
+5. Weekly reports cover 1-7 December and 8-14 December.
+6. Daily report receipt is checked at 10:00 AM the following day.
+7. Weekly report receipt is checked Monday at 2:00 PM following the week.
+8. Counter and Online are the approved channel labels; channel IDs link to the master.
+9. Similar transactions are not duplicates if separate transaction and receipt IDs
+   establish separate purchases.
+10. A large order requires checking, not automatic deletion.
+11. Original source files are retained unchanged. All cleaning is performed on copies.
+12. Invented data is labelled synthetic and used only for practice.

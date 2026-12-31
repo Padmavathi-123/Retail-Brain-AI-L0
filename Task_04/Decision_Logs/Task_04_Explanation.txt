@@ -1,0 +1,10 @@
+TASK 4 - CLEANING USING EVIDENCE
+Original rows: 1000
+Cleaned working rows: 1000
+All original rows are preserved in the cleaned working copy.
+The upload manifest confirms one original upload and one re-upload.
+Only the confirmed re-upload is excluded from the analysis copy.
+Uncertain records remain visible and are not automatically deleted.
+Reported sales values are preserved; calculated values are separate.
+Channel labels are standardised in a separate derived column.
+Row_By_Row_Accountability.csv accounts for every original row.

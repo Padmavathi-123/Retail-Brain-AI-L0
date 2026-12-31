@@ -1,0 +1,3 @@
+Report_ID,Upload_Batch_ID,Transaction_ID,Transaction_Date_Time,Store_ID,Product_ID,Product_Name,Channel_ID,Channel,Quantity,Unit_Price_INR,Discount_INR,Reported_Net_Sales_INR,Payment_Method,Receipt_No,Notes,Source_File,Source_Row_Number
+S001_20261214,S1_COUNTER_REUPLOAD_01,S1_COUNTER_0005,2026-12-14 08:12:00,S001,P001,Whole Wheat Bread,C001,Counter,2,50,10,90,Cash,RC_S1_COUNTER_0005,Duplicate upload copy; see upload manifest,Store_1_Counter_Report.csv,5
+S001_20261214,S1_COUNTER_BATCH_01,S1_COUNTER_0005,2026-12-14 08:12:00,S001,P001,Whole Wheat Bread,C001,Counter,2,50,10,90,Cash,RC_S1_COUNTER_0005,Synthetic practice transaction,Store_1_Counter_Report.csv,6
